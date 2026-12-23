@@ -1,0 +1,21 @@
+00:00.417  blend            | Read blend: "/home/deeroot/projects/gpu-asset/gpu.blend"
+00:00.675  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/home/deeroot/projects/gpu-asset/render.py:91: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+/home/deeroot/projects/gpu-asset/render.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:41.008  render           | Saved: 'final/hero.png'
+RENDERED final/hero.png
+01:24.720  render           | Saved: 'final/top.png'
+RENDERED final/top.png
+02:03.690  render           | Saved: 'final/back.png'
+RENDERED final/back.png
+02:50.544  render           | Saved: 'final/io.png'
+RENDERED final/io.png
+03:29.888  render           | Saved: 'final/fan.png'
+RENDERED final/fan.png
+04:09.535  render           | Saved: 'final/macro_end.png'
+RENDERED final/macro_end.png
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:35:40)
+
+Blender quit

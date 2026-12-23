@@ -1,0 +1,37 @@
+00:00.455  blend            | Read blend: "/home/deeroot/projects/gpu-asset/gpu_low.blend"
+EXPORT low tris 27650 high tris 168652
+EXPORT hidden faces 3138 of 10658
+EXPORT uv packed
+00:03.690  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/home/deeroot/projects/gpu-asset/export_game.py:154: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  bake_mat.use_nodes = True
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_albedo
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_rough
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_metal
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_emission
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_normal
+Info: Baking map saved to internal image, save it externally or pack it
+EXPORT baked gpu_ao
+EXPORT orm packed
+/home/deeroot/projects/gpu-asset/export_game.py:259: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+Info: Saved as "gpu_game.blend"
+INFO Draco is available, use library at /home/deeroot/projects/ai-3d-eval/tools/blender-5.2.6-linux-x64/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /home/deeroot/projects/ai-3d-eval/tools/blender-5.2.6-linux-x64/lib/libbf_intern_meshopt_bridge.so
+19:41:05 | INFO: Starting glTF 2.0 export
+19:41:05 | INFO: Extracting primitive: backplate
+19:41:05 | WARNING: backplate: Could not calculate tangents. Please try to triangulate the mesh first.
+19:41:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+19:41:11 | INFO: Primitives created: 1
+19:41:11 | INFO: Finished glTF 2.0 export in 6.195897340774536 s
+
+Warning: backplate: Could not calculate tangents. Please try to triangulate the mesh first.
+EXPORT glb /home/deeroot/projects/gpu-asset/game4k/kx90_gpu.glb
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:35:40)
+
+Blender quit

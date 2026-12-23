@@ -1,0 +1,18 @@
+# Portable Blender install (fetch it yourself; see tools/blender-5.2.6.sha256)
+tools/blender/
+tools/blender-5.2.6-linux-x64/
+
+# Python venvs and ML weights
+tools/venvs/
+tools/models/
+
+# Work in progress and reference photos (never ship)
+assets-wip/
+ref/
+/2026*_*.jpg
+
+# Caches and build artifacts
+__pycache__/
+*.pyc
+.godot/
+render*/
